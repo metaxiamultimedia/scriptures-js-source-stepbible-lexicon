@@ -1,7 +1,5 @@
 # @metaxia/scriptures-source-stepbible-lexicon
 
-It is a data source for [GematriaBible.com](https://gematriabible.com) — an interlinear Bible with gematria values and Strong's numbers.
-
 Hebrew and Greek lexicon data from [STEPBible](https://www.stepbible.org/) for use with [@metaxia/scriptures](https://github.com/metaxiamultimedia/scriptures-js).
 
 ## Features
@@ -105,6 +103,9 @@ npm test         # Includes a check of every row against STEPBible's TSV files
 The import is pinned to STEPBible-Data commit
 `52607753604a9a650b9ae62da8d069a8312eb99a`.
 
+`data/stepbible-tflsj.json` was generated from the `TFLSJ  0-5624` file at the same
+pinned commit (keys `G0001`–`G5624`).
+
 ## Data Source
 
 All lexicon data is sourced from [STEPBible-Data](https://github.com/STEPBible/STEPBible-Data) by Tyndale House, Cambridge.
@@ -113,7 +114,7 @@ All lexicon data is sourced from [STEPBible-Data](https://github.com/STEPBible/S
 
 - **TBESH**: `Lexicons/TBESH - Translators Brief lexicon of Extended Strongs for Hebrew - STEPBible.org CC BY.txt`
 - **TBESG**: `Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt`
-- **TFLSJ**: `Lexicons/TFLSJ - Translators Formatted full LSJ Bible lexicon - STEPBible.org CC BY.txt`
+- **TFLSJ**: `Lexicons/TFLSJ  0-5624 - Translators Formatted full LSJ Bible lexicon - STEPBible.org CC BY.txt` (two spaces after `TFLSJ`).
 
 ## License
 
